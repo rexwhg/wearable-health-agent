@@ -1,0 +1,13 @@
+{
+  "version": "engineering-v2",
+  "seed": 20261116,
+  "cases": 50,
+  "development": 10,
+  "test": 40,
+  "generation": "deterministic synthetic; no LLM-generated labels",
+  "sha256": {
+    "demo.json": "45a031bf89fdb28f58f142cb9d8edf542699940f2b0420a7d92f7e665c183cf4",
+    "labels.jsonl": "0bed8ec37bf05d19dc10e147f6addbc41e035b9b4b923923523970fb6d95f0cc",
+    "public.jsonl": "be7ceb84e1ae1fca17fa48fa81fbd10286cb63d17d4364610ce44124709db336"
+  }
+}

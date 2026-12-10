@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "records": [
+    {
+      "record_id": "audit_synth_simple_02_000",
+      "user_id": "audit_synth_simple_02",
+      "source": "watch",
+      "date": "2026-02-27",
+      "metric": "steps",
+      "value": 6674,
+      "unit": "count"
+    },
+    {
+      "record_id": "audit_synth_simple_02_001",
+      "user_id": "audit_synth_simple_02",
+      "source": "watch",
+      "date": "2026-02-28",
+      "metric": "steps",
+      "value": 2025,
+      "unit": "count"
+    },
+    {
+      "record_id": "audit_synth_simple_02_002",
+      "user_id": "audit_synth_simple_02",
+      "source": "watch",
+      "date": "2026-03-01",
+      "metric": "steps",
+      "value": 7853,
+      "unit": "count"
+    },
+    {
+      "record_id": "audit_synth_simple_02_003",
+      "user_id": "audit_synth_simple_02",
+      "source": "watch",
+      "date": "2026-03-02",
+      "metric": "steps",
+      "value": 8982,
+      "unit": "count"
+    }
+  ]
+}

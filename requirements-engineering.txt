@@ -1,0 +1,2 @@
+# Python >=3.10. Production CLI uses the standard library only.
+pytest==9.2.0
