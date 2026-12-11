@@ -1,5 +1,7 @@
 # Wearable Health Agent
 
+[![CI](https://github.com/rexwhg/wearable-health-agent/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/rexwhg/wearable-health-agent/actions/workflows/ci.yml)
+
 A tool-using time-series QA agent for multi-source daily wearable health records, featuring user-scoped data normalization, bounded retry/fault tolerance, and zero-LLM-call deterministic answer verification.
 
 ## Architecture
