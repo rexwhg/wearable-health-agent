@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="730" viewBox="0 0 1040 730"><title>recovery</title>
+<rect x="0" y="0" width="1040" height="730" fill="#F4F1E6"/>
+<g transform="translate(40 32) scale(0.86) rotate(0)">
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M6.29 -3.07A7 7 0 1 1 -5.44 -4.41" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M10.79 -5.26A12 12 0 1 1 -9.33 -7.55" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M15.28 -7.45A17 17 0 1 1 -13.21 -10.70" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M18.00 18.00L33.00 3.00" stroke="#063E36" stroke-width="3"/>
+</g>
+<text x="91" y="57" fill="#063E36" font-family="Menlo, sans-serif" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="1.2">HEALTHAGENT   /   02   RECOVERY</text>
+<path d="M40.00 80.00L1000.00 80.00" stroke="#B4BEB7" stroke-width="1"/>
+<text x="38" y="144" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="43" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="-0.6">工具执行失败时，恢复改善最大</text>
+<text x="40" y="190" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="24" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">Qwen3-4B 同基座对照  /  40 道合成留出题 × 8 种错误  /  每个模型 320 次恢复</text>
+<text x="40" y="252" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">错误类别</text>
+<text x="768" y="252" fill="#B84421" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">基座</text>
+<text x="988" y="252" fill="#063E36" font-family="Arial, sans-serif" font-size="22" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">LoRA</text>
+<path d="M262.00 273.00L262.00 617.00" stroke="#CDD4C9" stroke-width="1"/>
+<text x="262" y="252" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">0%</text>
+<path d="M372.00 273.00L372.00 617.00" stroke="#CDD4C9" stroke-width="1"/>
+<text x="372" y="252" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">25%</text>
+<path d="M482.00 273.00L482.00 617.00" stroke="#CDD4C9" stroke-width="1"/>
+<text x="482" y="252" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">50%</text>
+<path d="M592.00 273.00L592.00 617.00" stroke="#CDD4C9" stroke-width="1"/>
+<text x="592" y="252" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">75%</text>
+<path d="M702.00 273.00L702.00 617.00" stroke="#CDD4C9" stroke-width="1"/>
+<text x="702" y="252" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">100%</text>
+<text x="40" y="305" fill="#063E36" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">用户范围</text>
+<path d="M262.00 296.00L702.00 296.00" stroke="#D0D8D2" stroke-width="2"/>
+<path d="M548.00 296.00L702.00 296.00" stroke="#95B3A3" stroke-width="7"/>
+<circle cx="548.00" cy="296.00" r="9" fill="#B84421" stroke="none" stroke-width="1"/>
+<circle cx="702.00" cy="296.00" r="10" fill="#063E36" stroke="none" stroke-width="1"/>
+<text x="835" y="305" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">65.00%</text>
+<text x="988" y="305" fill="#063E36" font-family="Arial, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">100%</text>
+<text x="40" y="366" fill="#063E36" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">指标范围</text>
+<path d="M262.00 357.00L702.00 357.00" stroke="#D0D8D2" stroke-width="2"/>
+<path d="M625.00 357.00L702.00 357.00" stroke="#95B3A3" stroke-width="7"/>
+<circle cx="625.00" cy="357.00" r="9" fill="#B84421" stroke="none" stroke-width="1"/>
+<circle cx="702.00" cy="357.00" r="10" fill="#063E36" stroke="none" stroke-width="1"/>
+<text x="835" y="366" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">82.50%</text>
+<text x="988" y="366" fill="#063E36" font-family="Arial, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">100%</text>
+<text x="40" y="427" fill="#063E36" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">操作类型</text>
+<path d="M262.00 418.00L702.00 418.00" stroke="#D0D8D2" stroke-width="2"/>
+<path d="M614.00 418.00L702.00 418.00" stroke="#95B3A3" stroke-width="7"/>
+<circle cx="614.00" cy="418.00" r="9" fill="#B84421" stroke="none" stroke-width="1"/>
+<circle cx="702.00" cy="418.00" r="10" fill="#063E36" stroke="none" stroke-width="1"/>
+<text x="835" y="427" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">80.00%</text>
+<text x="988" y="427" fill="#063E36" font-family="Arial, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">100%</text>
+<text x="40" y="488" fill="#063E36" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">时间窗口</text>
+<path d="M262.00 479.00L702.00 479.00" stroke="#D0D8D2" stroke-width="2"/>
+<path d="M592.00 479.00L702.00 479.00" stroke="#95B3A3" stroke-width="7"/>
+<circle cx="592.00" cy="479.00" r="9" fill="#B84421" stroke="none" stroke-width="1"/>
+<circle cx="702.00" cy="479.00" r="10" fill="#063E36" stroke="none" stroke-width="1"/>
+<text x="835" y="488" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">75.00%</text>
+<text x="988" y="488" fill="#063E36" font-family="Arial, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">100%</text>
+<text x="40" y="549" fill="#063E36" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">参数结构</text>
+<path d="M262.00 540.00L702.00 540.00" stroke="#D0D8D2" stroke-width="2"/>
+<path d="M533.35 540.00L702.00 540.00" stroke="#95B3A3" stroke-width="7"/>
+<circle cx="533.35" cy="540.00" r="9" fill="#B84421" stroke="none" stroke-width="1"/>
+<circle cx="702.00" cy="540.00" r="10" fill="#063E36" stroke="none" stroke-width="1"/>
+<text x="835" y="549" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">61.67%</text>
+<text x="988" y="549" fill="#063E36" font-family="Arial, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">100%</text>
+<text x="40" y="610" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">工具执行</text>
+<path d="M262.00 601.00L702.00 601.00" stroke="#D0D8D2" stroke-width="2"/>
+<path d="M328.00 601.00L702.00 601.00" stroke="#95B3A3" stroke-width="7"/>
+<circle cx="328.00" cy="601.00" r="9" fill="#B84421" stroke="none" stroke-width="1"/>
+<circle cx="702.00" cy="601.00" r="10" fill="#063E36" stroke="none" stroke-width="1"/>
+<text x="835" y="610" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">15.00%</text>
+<text x="988" y="610" fill="#063E36" font-family="Arial, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">100%</text>
+<path d="M40.00 652.00L1000.00 652.00" stroke="#B4BEB7" stroke-width="1"/>
+<text x="40" y="699" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">三种缺参先取平均，六类再等权。恢复须有合法工具结果，且最终标签正确。</text></svg>

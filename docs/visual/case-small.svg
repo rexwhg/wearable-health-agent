@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="449" viewBox="0 0 560 449"><title>case-small</title>
+<rect x="0" y="0" width="560" height="449" fill="#F4F1E6"/>
+<text x="26" y="56" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="31" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">三天缺一天，分母是多少？</text>
+<text x="26" y="103" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">公开合成测试  /  手表步数</text>
+<text x="85" y="171" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">03.01</text>
+<text x="85" y="229" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="35" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">100</text>
+<text x="277" y="171" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">03.02</text>
+<text x="277" y="229" fill="#B84421" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="35" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">缺测</text>
+<text x="469" y="171" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">03.03</text>
+<text x="469" y="229" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="35" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">300</text>
+<path d="M26.00 266.00L532.00 266.00" stroke="#B7C5B9" stroke-width="1"/>
+<text x="26" y="322" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="31" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">(100 + 300) ÷ 2 = 200 步</text>
+<text x="26" y="382" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">注入错误答案 201，复算后移除该结论。</text></svg>

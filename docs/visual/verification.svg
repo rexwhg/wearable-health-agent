@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="592" viewBox="0 0 1040 592"><title>verification</title>
+<rect x="0" y="0" width="1040" height="592" fill="#F4F1E6"/>
+<g transform="translate(40 32) scale(0.86) rotate(0)">
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M6.29 -3.07A7 7 0 1 1 -5.44 -4.41" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M10.79 -5.26A12 12 0 1 1 -9.33 -7.55" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M15.28 -7.45A17 17 0 1 1 -13.21 -10.70" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M18.00 18.00L33.00 3.00" stroke="#063E36" stroke-width="3"/>
+</g>
+<text x="91" y="57" fill="#063E36" font-family="Menlo, sans-serif" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="1.2">HEALTHAGENT   /   01   VERIFICATION</text>
+<path d="M40.00 80.00L1000.00 80.00" stroke="#B4BEB7" stroke-width="1"/>
+<text x="38" y="144" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="43" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="-0.6">复用同一份工具输出，纠正了 4 题</text>
+<text x="40" y="190" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="24" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">40 道冻结合成题  /  答案和状态联合计分  /  每格代表一道题，按结果排序</text>
+<text x="40" y="274" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">直接作答</text>
+<rect x="218" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="233" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="248" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="263" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="278" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="293" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="308" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="323" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="338" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="353" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="377" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="392" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="407" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="422" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="437" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="452" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="467" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="482" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="497" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="512" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="536" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="551" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="566" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="581" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="596" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="611" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="626" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="641" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="656" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="671" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="695" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="710" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="725" y="247" width="11" height="35" fill="#063E36"/>
+<rect x="740" y="247" width="11" height="35" fill="#D3D9CE"/>
+<rect x="755" y="247" width="11" height="35" fill="#D3D9CE"/>
+<rect x="770" y="247" width="11" height="35" fill="#D3D9CE"/>
+<rect x="785" y="247" width="11" height="35" fill="#D3D9CE"/>
+<rect x="800" y="247" width="11" height="35" fill="#D3D9CE"/>
+<rect x="815" y="247" width="11" height="35" fill="#D3D9CE"/>
+<rect x="830" y="247" width="11" height="35" fill="#D3D9CE"/>
+<text x="995" y="276" fill="#063E36" font-family="Arial, sans-serif" font-size="33" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">33/40</text>
+<text x="40" y="348" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">调用工具</text>
+<rect x="218" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="233" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="248" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="263" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="278" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="293" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="308" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="323" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="338" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="353" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="377" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="392" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="407" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="422" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="437" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="452" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="467" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="482" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="497" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="512" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="536" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="551" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="566" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="581" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="596" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="611" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="626" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="641" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="656" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="671" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="695" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="710" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="725" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="740" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="755" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="770" y="321" width="11" height="35" fill="#063E36"/>
+<rect x="785" y="321" width="11" height="35" fill="#D3D9CE"/>
+<rect x="800" y="321" width="11" height="35" fill="#D3D9CE"/>
+<rect x="815" y="321" width="11" height="35" fill="#D3D9CE"/>
+<rect x="830" y="321" width="11" height="35" fill="#D3D9CE"/>
+<text x="995" y="350" fill="#063E36" font-family="Arial, sans-serif" font-size="33" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">36/40</text>
+<text x="40" y="422" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">工具＋验证</text>
+<rect x="218" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="233" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="248" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="263" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="278" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="293" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="308" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="323" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="338" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="353" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="377" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="392" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="407" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="422" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="437" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="452" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="467" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="482" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="497" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="512" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="536" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="551" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="566" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="581" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="596" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="611" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="626" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="641" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="656" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="671" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="695" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="710" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="725" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="740" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="755" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="770" y="395" width="11" height="35" fill="#063E36"/>
+<rect x="785" y="395" width="11" height="35" fill="#E3532B"/>
+<rect x="800" y="395" width="11" height="35" fill="#E3532B"/>
+<rect x="815" y="395" width="11" height="35" fill="#E3532B"/>
+<rect x="830" y="395" width="11" height="35" fill="#E3532B"/>
+<text x="995" y="424" fill="#063E36" font-family="Arial, sans-serif" font-size="33" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">40/40</text>
+<text x="40" y="481" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">答对题数</text>
+<rect x="219" y="463" width="14" height="20" fill="#E3532B"/>
+<text x="248" y="481" fill="#B84421" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">验证后新增正确 4 题</text>
+<text x="990" y="481" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="end" letter-spacing="0">新增模型调用 0 次</text>
+<path d="M40.00 514.00L1000.00 514.00" stroke="#B4BEB7" stroke-width="1"/>
+<text x="40" y="561" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">其中 3 题改正回答状态，1 题移除两条无依据的均值。三组均含 8 道规则题。</text></svg>

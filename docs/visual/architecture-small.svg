@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="548" viewBox="0 0 560 548"><title>architecture-small</title>
+<rect x="0" y="0" width="560" height="548" fill="#063E36"/>
+<text x="28" y="57" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="31" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">工具问答与复算</text>
+<path d="M29.00 86.00L530.00 86.00" stroke="#6F8A7D" stroke-width="1"/>
+<path d="M46.00 139.00L46.00 475.00" stroke="#A2E9C6" stroke-width="3"/>
+<circle cx="46.00" cy="140.00" r="11" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<text x="78" y="148" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">解析问题</text>
+<text x="211" y="148" fill="#F6F6EF" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">绑定用户、指标与时间窗</text>
+<circle cx="46.00" cy="224.00" r="11" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<text x="78" y="232" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">统计工具</text>
+<text x="211" y="232" fill="#F6F6EF" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">按来源聚合，失败时有限重试</text>
+<circle cx="46.00" cy="308.00" r="11" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<text x="78" y="316" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">候选答案</text>
+<text x="211" y="316" fill="#F6F6EF" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">记录数值、状态和证据 ID</text>
+<circle cx="46.00" cy="392.00" r="11" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<text x="78" y="400" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">独立复算</text>
+<text x="211" y="400" fill="#A2E9C6" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">从原始记录重算，检查证据</text>
+<circle cx="46.00" cy="476.00" r="11" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<text x="78" y="484" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">返回结果</text>
+<text x="211" y="484" fill="#F6F6EF" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">保留冲突，移除无依据结论</text></svg>

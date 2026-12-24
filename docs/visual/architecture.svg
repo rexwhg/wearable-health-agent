@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="604" viewBox="0 0 1040 604"><title>architecture</title>
+<rect x="0" y="0" width="1040" height="604" fill="#063E36"/>
+<text x="40" y="58" fill="#F6F6EF" font-family="Georgia, sans-serif" font-size="26" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">HealthAgent</text>
+<text x="998" y="57" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="25" font-weight="normal" font-style="normal" text-anchor="end" letter-spacing="0">原始记录如何核对工具答案</text>
+<path d="M40.00 83.00L1000.00 83.00" stroke="#637571" stroke-width="1"/>
+<text x="118" y="156" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="27" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">自然语言问题</text>
+<path d="M178.00 219.00L320.00 219.00" stroke="#A2E9C6" stroke-width="3"/>
+<path d="M318.00 212.00L330.00 219.00L318.00 226.00Z" fill="#A2E9C6" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<path d="M87.00 199.00L141.00 199.00" stroke="#F6F6EF" stroke-width="4"/>
+<path d="M87.00 218.00L160.00 218.00" stroke="#F6F6EF" stroke-width="4"/>
+<path d="M87.00 237.00L123.00 237.00" stroke="#F6F6EF" stroke-width="4"/>
+<text x="388" y="156" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="27" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">统计工具</text>
+<path d="M448.00 219.00L592.00 219.00" stroke="#A2E9C6" stroke-width="3"/>
+<path d="M590.00 212.00L602.00 219.00L590.00 226.00Z" fill="#A2E9C6" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<rect x="355" y="202.90540540540542" width="11" height="45.0945945945946" fill="#A2E9C6"/>
+<rect x="373" y="234.31756756756758" width="11" height="13.682432432432432" fill="#A2E9C6"/>
+<rect x="391" y="194.9391891891892" width="11" height="53.060810810810814" fill="#A2E9C6"/>
+<rect x="409" y="187.3108108108108" width="11" height="60.689189189189186" fill="#A2E9C6"/>
+<text x="663" y="156" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="27" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">候选答案</text>
+<path d="M723.00 219.00L845.00 219.00" stroke="#A2E9C6" stroke-width="3"/>
+<path d="M843.00 212.00L855.00 219.00L843.00 226.00Z" fill="#A2E9C6" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<path d="M639 187h32l16 16v48h-48Z M671 187v16h16 M650 217h26 M650 231h18" fill="none" stroke="#F6F6EF" stroke-width="3" stroke-linejoin="round"/>
+<text x="914" y="156" fill="#F6F6EF" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="27" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">验证结果</text>
+<circle cx="914.00" cy="219.00" r="35" fill="none" stroke="#A2E9C6" stroke-width="3"/>
+<path d="M896 219l13 13 24 -28" fill="none" stroke="#A2E9C6" stroke-width="4" stroke-linejoin="round"/>
+<text x="118" y="301" fill="#BBDBCE" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">用户与时间窗</text>
+<text x="388" y="301" fill="#BBDBCE" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">指标与聚合</text>
+<text x="663" y="301" fill="#BBDBCE" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">数值与状态</text>
+<text x="914" y="301" fill="#BBDBCE" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">结论与覆盖率</text>
+<path d="M612 246 H450 M462 238L450 246L462 254" fill="none" stroke="#92BBAB" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="279" fill="#BBDBCE" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">失败重试</text>
+<path d="M78 420 H780 V263 H867" fill="none" stroke="#A2E9C6" stroke-width="3" stroke-linejoin="round"/>
+<path d="M866.00 256.00L879.00 263.00L866.00 270.00Z" fill="#A2E9C6" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<path d="M274 420 V255 H337" fill="none" stroke="#A2E9C6" stroke-width="2" stroke-linejoin="round"/>
+<path d="M335.00 248.00L348.00 255.00L335.00 262.00Z" fill="#A2E9C6" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="78.00" cy="420.00" r="7" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<circle cx="274.00" cy="420.00" r="7" fill="#A2E9C6" stroke="none" stroke-width="1"/>
+<text x="78" y="392" fill="#A2E9C6" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="24" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">原始记录</text>
+<text x="524" y="391" fill="#A2E9C6" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="24" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">从原始记录独立复算</text>
+<path d="M495.00 412.00L510.00 420.00L495.00 428.00Z" fill="#A2E9C6" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="40" y="550" fill="#BBDBCE" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">验证路径</text>
+<text x="185" y="550" fill="#F6F6EF" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">重新计算统计量，核对单位、日期、证据 ID 和已取回的记录。</text>
+<path d="M40.00 493.00L1000.00 493.00" stroke="#66877B" stroke-width="1"/></svg>

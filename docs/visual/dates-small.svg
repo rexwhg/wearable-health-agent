@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="655" viewBox="0 0 560 655"><title>dates-small</title>
+<rect x="0" y="0" width="560" height="655" fill="#F4F1E6"/>
+<text x="26" y="56" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="32" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">日期增强带来的净变化</text>
+<text x="26" y="102" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">增强组减普通组，单位为答对题数</text>
+<text x="26" y="165" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">历史日期错误  /  192 题</text>
+<path d="M295.00 178.00L295.00 273.00" stroke="#4C5B5A" stroke-width="1"/>
+<text x="26" y="213" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">42</text>
+<rect x="295" y="194" width="156.55" height="23" fill="#063E36"/>
+<text x="460.55" y="214" fill="#063E36" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" letter-spacing="0">+101</text>
+<text x="26" y="256" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">43</text>
+<rect x="295" y="237" width="153.45000000000002" height="23" fill="#063E36"/>
+<text x="457.45000000000005" y="257" fill="#063E36" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" letter-spacing="0">+99</text>
+<text x="26" y="316" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">历史日期正确  /  192 题</text>
+<path d="M295.00 329.00L295.00 424.00" stroke="#4C5B5A" stroke-width="1"/>
+<text x="26" y="364" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">42</text>
+<rect x="155.5" y="345" width="139.5" height="23" fill="#B84421"/>
+<text x="146.5" y="365" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">-90</text>
+<text x="26" y="407" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">43</text>
+<rect x="183.39999999999998" y="388" width="111.60000000000001" height="23" fill="#B84421"/>
+<text x="174.39999999999998" y="408" fill="#B84421" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="end" letter-spacing="0">-72</text>
+<text x="26" y="467" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">全部留出题  /  1,248 题</text>
+<path d="M295.00 480.00L295.00 575.00" stroke="#4C5B5A" stroke-width="1"/>
+<text x="26" y="515" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">42</text>
+<rect x="295" y="496" width="41.85" height="23" fill="#063E36"/>
+<text x="345.85" y="516" fill="#063E36" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" letter-spacing="0">+27</text>
+<text x="26" y="558" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">43</text>
+<rect x="295" y="539" width="72.85000000000001" height="23" fill="#063E36"/>
+<text x="376.85" y="559" fill="#063E36" font-family="Arial, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" letter-spacing="0">+47</text>
+<text x="26" y="619" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="21" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">左列为种子。前两组仅含相对日期题。</text></svg>

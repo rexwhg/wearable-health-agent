@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="625" viewBox="0 0 1040 625"><title>case</title>
+<rect x="0" y="0" width="1040" height="625" fill="#F4F1E6"/>
+<g transform="translate(40 32) scale(0.86) rotate(0)">
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M6.29 -3.07A7 7 0 1 1 -5.44 -4.41" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M10.79 -5.26A12 12 0 1 1 -9.33 -7.55" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="translate(18 18) scale(1) rotate(0)">
+<path d="M15.28 -7.45A17 17 0 1 1 -13.21 -10.70" fill="none" stroke="#063E36" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M18.00 18.00L33.00 3.00" stroke="#063E36" stroke-width="3"/>
+</g>
+<text x="91" y="57" fill="#063E36" font-family="Menlo, sans-serif" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="1.2">HEALTHAGENT   /   04   REPLAY</text>
+<path d="M40.00 80.00L1000.00 80.00" stroke="#B4BEB7" stroke-width="1"/>
+<text x="38" y="144" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="43" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="-0.6">三天里缺一天，平均步数该除以几？</text>
+<text x="40" y="190" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="24" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">公开合成测试  /  3 月 1 日至 3 日  /  同一手表、同一用户</text>
+<text x="132" y="264" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">03.01</text>
+<rect x="94" y="396.0" width="76" height="39.0" fill="#12846D"/>
+<text x="132" y="382.0" fill="#063E36" font-family="Arial, sans-serif" font-size="28" font-weight="bold" font-style="normal" text-anchor="middle" letter-spacing="0">100</text>
+<path d="M50.00 436.00L214.00 436.00" stroke="#063E36" stroke-width="2"/>
+<text x="310" y="264" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">03.02</text>
+<text x="310" y="387" fill="#B84421" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="26" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">缺测</text>
+<path d="M270.00 431.00L350.00 431.00" stroke="#B84421" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M228.00 436.00L392.00 436.00" stroke="#063E36" stroke-width="2"/>
+<text x="488" y="264" fill="#4C5B5A" font-family="Menlo, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="0">03.03</text>
+<rect x="450" y="318.0" width="76" height="117.0" fill="#12846D"/>
+<text x="488" y="304.0" fill="#063E36" font-family="Arial, sans-serif" font-size="28" font-weight="bold" font-style="normal" text-anchor="middle" letter-spacing="0">300</text>
+<path d="M406.00 436.00L570.00 436.00" stroke="#063E36" stroke-width="2"/>
+<path d="M593.00 242.00L593.00 491.00" stroke="#B6C5BA" stroke-width="1"/>
+<text x="640" y="282" fill="#063E36" font-family="Arial, sans-serif" font-size="30" font-weight="bold" font-style="normal" text-anchor="start" letter-spacing="0">(100 + 300) ÷ 2</text>
+<text x="637" y="385" fill="#063E36" font-family="Georgia, sans-serif" font-size="96" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">200</text>
+<text x="824" y="384" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="27" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">步</text>
+<text x="641" y="448" fill="#063E36" font-family="PingFang SC Heavy, PingFang SC, sans-serif" font-size="24" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">覆盖 2 / 3 天</text>
+<text x="49" y="498" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">缺测保留为空，不计入均值分母。</text>
+<path d="M40.00 547.00L1000.00 547.00" stroke="#B4BEB7" stroke-width="1"/>
+<text x="40" y="594" fill="#4C5B5A" font-family="PingFang SC Regular, PingFang SC, sans-serif" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" letter-spacing="0">把答案人为改成 201，验证器返回 value_mismatch，移除这条结论。</text></svg>
